@@ -20,7 +20,7 @@
     "@astrojs/mdx": "7.0.2",
     "@astrojs/rss": "4.0.19",
     "@astrojs/sitemap": "3.7.3",
-    "@fontsource/roboto": "5.2.10",
+    "@fontsource/roboto": "6.0.0",
     "@fortawesome/fontawesome-svg-core": "7.3.0",
     "@fortawesome/free-brands-svg-icons": "7.3.0",
     "@fortawesome/free-regular-svg-icons": "7.3.0",
